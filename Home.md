@@ -9,4 +9,4 @@
 ###[Storyboards](https://github.com/brixon118/CSC4263-ART4240/wiki/Story-Boards)
 ###[Gameplay](https://github.com/brixon118/CSC4263-ART4240/wiki/Basic-Game-Concept)
 ###[Combat](https://github.com/brixon118/CSC4263-ART4240/wiki/Combat)
-###[Technical Design]()
+###[Technical Design](https://github.com/brixon118/CSC4263-ART4240/wiki/Technical-Design)
