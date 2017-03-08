@@ -4,11 +4,16 @@ full of water the ship will sink and the team that sunk will lose their ship wit
 
 # Healing
 
-# Side guns
-These are 
-
-# Flak cannon
-
-# Front gun
+# Side Guns
+There will be one side gun on the left and right side of the ship. When a player is manning one of these guns, a cursor appears off the bow. The player controls the cursor with their thumbstick. The guns can only rotate (50) degrees left and (50) degrees, and the cursor will only move within that range and can only move within a (100) radius around the gun. These guns have a script that will spawn an explosive projectile, which is fired in a parabola. The vertical angle is determined by taking the arccos of the distance between the firing gun and the location of the cursor when fired divided by two times the force of the projectile. That should cause the projectile land on the location of the cursor when the gun was fired. When the cursor lands, it creates an explosion effect that has a radius of (5). The projectile will not collide with anything besides the flak cannon explosions while it is not on the same y axis as the ships, land, and water. As such the player may shoot over land and other objects and hit the opposing team.
 
 
+
+# Flak Cannon
+The flak cannon is a defensive tool. It is placed at the center of the ship where a player can man it from the appropriate room. Unlike the other guns this one can rotate 360 degrees, however it can only rotate (15) degrees per second. This gun will make a protective shield of explosions (50) units away from the ship in a (30) degree curve. Any side gun projectiles that pass the y axis of the explosions will be instantly deleted. Projectiles from the front gun will pass through unimpeded. The explosions do not deal damage. 
+
+# Front Gun
+The front gun does not rotate requiring the ship to move in order to line up a shot. In addition it shoots in a straight line and will be blocked by land. The front gun has a script that will spawn of balistic projectile
+
+# Projectile Super Class
+The projectile is a simple object that is spawned by a gun, it has a set amount of damage it deals
