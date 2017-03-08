@@ -10,3 +10,11 @@ Each ship will have movement functionality via the Engines room interaction to e
 There are numerous modifers added into the game to keep replayability high, keep interactions fresh, and keep the players involved. There will be various ships to choose from at the onset of the game where some ships will be more defensive oriented, some speed and mobility oriented, other's will be more offensive oriented with mixes between the defining characteristics of the ship. The Locations of the scrap situated around the map will be semi-random as in there will be higher concentrated areas closer to the middle to instigate more interaction between the two teams, but the overall placement of scrap will fairly random across the map to push players to explore more areas where scrap may have accumulated over a long time. Ship powerups will also be in the game to where the team that gets it will get an improvement to the ship. These powerups will range from upgrading the speed and turning of the ship to getting an upgrade for the weaponry, for example the front cannon upgraded will switch to torpedoes that are faster and do more damage.
 
 The most significant modifier will be the addition of a weather aspect. As the game draws nearer to the end by way of time, the corners of the map will start being disrupted by bad weather that slowly close into the middle of the map. This weather will affect the ships by making them more difficult to control, the ships will start to take on a small amount of water that will continually grow the longer the players are in the bad weather, and for prolonged periods in the weather,  the ship will start to take damage as well. The weather will slowly encapsulate most of the map until only a section of the middle of the map is free of weather effects. This modifier is made to significantly increase the tension and interaction between teams nearing the end of the game.
+
+#Influences
+### Lovers in a Dangerous Spacetime
+Cooperative teamwork, Cooperative ship control, Ship combat, Ship layout, Simplified controls, Upgradable ships, Offensive and Defensive Weaponry
+### The Culling
+Weather modifier, Competitive mindset, Tension increases as game progresses
+### Sunless Sea
+Naughtical theme, Ship design
