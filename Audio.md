@@ -1,0 +1,2 @@
+#Audio
+For the game sound and music, we will be developing our own 8-bit style audio. <software> will be used to compose these sounds and music because we intend for this game to use 100% original assets.
