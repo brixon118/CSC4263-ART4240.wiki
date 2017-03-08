@@ -4,4 +4,5 @@
 ##Introduction
 "GAME TITLE" is a multiplayer combat-based shooter based on the popular steam game Lovers in a Dangerous Spacetime. We wanted the game to be a simple, fun shooter where users can easily compete with their friends. The game will be available on a pc platform.
 
-##Table of Conents
+##Table of Contents
+[Gameplay]()
