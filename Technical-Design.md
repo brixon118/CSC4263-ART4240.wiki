@@ -1,1 +1,6 @@
 # Game Structure
+![](https://github.com/brixon118/CSC4263-ART4240/blob/master/WIP.png)
+
+We plan to take an object-oriented approach to organizing and initializing the data structures for the game. We will be using C# Script as it is compatible with Unity. As can be seen from the above image, we will have a master game object that will contain both ships, as well as conditional code for the game. This includes weather systems, end-game code, etc). 
+we will be using a ship object as a means to connect all of the working components on the ship. The ship will have 5 rooms. Each room will be of the abstract room type. Each room, will have attributes for the respective room type (i.e. the left gun room will have a gun attribute) as well as a station attribute for each room (this allows for a player to check-in and take control of whatever is in the room, get this checked with the team). The ship class will also contain hallways (this is good if the hallways get damaged, otherwise, we won't need code for the hallways). Other information that the ship class will hold will be health and scrap count. 
+Lastly, the ship will contain two player objects, also coming from an abstract player class. The multiple controller settings will be constructed in the player class. A boolean will be implemented to differentiate between controller settings.
