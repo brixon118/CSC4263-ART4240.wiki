@@ -1,4 +1,4 @@
-# Enter Game Title here
+# Skeleton Crew
 ### Developed by Robin Tallitsch, Triston Lamonte, Kyle Eastin, Terrin Sampey and Miles Vesper
 ---
 ##Introduction
