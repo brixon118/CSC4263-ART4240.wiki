@@ -9,3 +9,5 @@ Art
     Ultimately the game will be very simple to understand and all assets will be easily identifiable. To demonstrate the art style I've attached some art-concept images. Featured are the general sea, the navy character (top down) who will be moving within the map, and an un-evolved ship (not featuring hallways, rooms, guns, etc.)
 
 [[http://i67.tinypic.com/2jfwsh4.png]]
+[[http://i67.tinypic.com/imv4g5.png]]
+[[http://i68.tinypic.com/15dv2xi.png]]
