@@ -15,6 +15,6 @@ Miles Vesper - Programmer
 ###[Storyboards](https://github.com/brixon118/CSC4263-ART4240/wiki/Story-Boards)
 ###[Audio](https://github.com/brixon118/CSC4263-ART4240/wiki/Audio)
 ###[Basic Game Combat](https://github.com/brixon118/CSC4263-ART4240/wiki/Basic-Game-Concept)
-###[Gameplay]()
+###[Gameplay](https://github.com/brixon118/CSC4263-ART4240/wiki/Gameplay)
 ###[Combat](https://github.com/brixon118/CSC4263-ART4240/wiki/Combat)
 ###[Technical Design](https://github.com/brixon118/CSC4263-ART4240/wiki/Technical-Design)
