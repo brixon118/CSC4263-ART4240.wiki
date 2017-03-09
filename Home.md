@@ -1,10 +1,10 @@
 # Skeleton Crew
 ### Developed by Ship-Shape Studios.
-Robin Tallitsch - Leader, Programmer
-Triston Lamonte - Lead Audio Engineer, Programmer 
-Kyle Eastin - Programmer, Composer, Audio Engineer
-Terrin Sampey - Artist
-Miles Vesper - Programmer
+Robin Tallitsch - Leader, Programmer  
+Triston Lamonte - Lead Audio Engineer, Programmer   
+Kyle Eastin - Programmer, Composer, Audio Engineer  
+Terrin Sampey - Artist  
+Miles Vesper - Programmer  
 
 ---
 ##Introduction
