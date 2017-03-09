@@ -1,4 +1,4 @@
-# Art
+Art
 
     The art concept for our 2D video game has remained quite simple and will closely resemble modern cartoons. The game will be split-screen top down perspective or over-head view. The main inspiration for this game was "Lovers in a Dangerous Spacetime". Much like the game-art for Lovers our art style will feature mostly flat colors & clean lines. In addition there will be some shading but nothing that would make the assets look 3 dimensional. However, in contrast to Lovers, the features of our game won't glow and the color pallet will consist of much more naturally occurring tones (dark blues, browns, whites, and grays). Our assets will also look slightly more realistic/less abstract and hopefully give the gamer the experience of playing a fun straight forward naval warfare game that is easy on the eyes. 
 
@@ -8,3 +8,4 @@
 
     Ultimately the game will be very simple to understand and all assets will be easily identifiable. To demonstrate the art style I've attached some art-concept images. Featured are the general sea, the navy character (top down) who will be moving within the map, and an un-evolved ship (not featuring hallways, rooms, guns, etc.)
 
+[[http://i67.tinypic.com/2jfwsh4.png]]
