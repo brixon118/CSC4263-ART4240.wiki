@@ -3,9 +3,9 @@
 * The script moves the ship in the direction the nose of the ship is pointed, at a rate of (10 units per second), when the appropriate trigger is held down. 
 * When the thumbstick is pushed in a direction the ship rotates, at a rate of (10 degrees per second), to match the direction the thumbstick is pointed.
 * The script decides which input to use based on the int variable **playerInput**. 
-* If the int is equal to 0 then there is no controller input
-* If the int is equal to 1 it uses the input of player one on that ship
-* If the int is equal to 2 then the script uses the input of player two on that ship.
+* If **playerInput** is equal to 0 then there is no controller input
+* If **playerInput** is equal to 1 it uses the input of player one on that ship
+* If **playerInput** is equal to 2 then the script uses the input of player two on that ship.
 * **PlayerInput** is updated in the update() function to be equal to the value of the public int **playerControlled **in the NavRoom object.
 
 ## Side Guns
