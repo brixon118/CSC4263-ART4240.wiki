@@ -1,4 +1,5 @@
-#Mechanics
+# Mechanics 
+
 Each ship will start out with basic weapons and health values for each room as described on the combat page. Now the game needed some kind of system that influences the ships to move around, which we plan to implement in three ways, through the collection of scrap parts, additional or "power-up" guns and change in weather. 
 ##Scraps
 Scraps will spawn on the map on random (x,y) coordinates, that when the ships swim over them they will be awarded a random amount of points based on the value of the scrap object. Ships will collect the scraps through the use of colliders connected to the scrap object and the ship.
