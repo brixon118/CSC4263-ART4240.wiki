@@ -6,7 +6,7 @@
 * If **playerInput** is equal to 0 then there is no controller input
 * If **playerInput** is equal to 1, the script uses the input of player one on that ship
 * If **playerInput** is equal to 2, the script uses the input of player two on that ship.
-* **PlayerInput** is updated in the update() function to be equal to the value of the public int **playerControlled **in the NavRoom object.
+* **playerInput** is updated in the update() function to be equal to the value of the public int **playerControlled** in the NavRoom object.
 
 ## Side Guns
 
