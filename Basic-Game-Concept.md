@@ -11,7 +11,7 @@ There are numerous modifers added into the game to keep replayability high, keep
 
 The most significant modifier will be the addition of a weather aspect. As the game draws nearer to the end by way of time, the corners of the map will start being disrupted by bad weather that slowly close into the middle of the map. This weather will affect the ships by making them more difficult to control, the ships will start to take on a small amount of water that will continually grow the longer the players are in the bad weather, and for prolonged periods in the weather,  the ship will start to take damage as well. The weather will slowly encapsulate most of the map until only a section of the middle of the map is free of weather effects. This modifier is made to significantly increase the tension and interaction between teams nearing the end of the game.
 
-#Influences
+# Influences
 ### Lovers in a Dangerous Spacetime
 Cooperative teamwork, Cooperative ship control, Ship combat, Ship layout, Simplified controls, Upgradable ships, Offensive and Defensive Weaponry
 ### The Culling
