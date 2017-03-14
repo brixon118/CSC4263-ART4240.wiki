@@ -1,3 +1,3 @@
-#Audio
+# Audio 
 The audio aspects will be a mixture of original aspects and sounds produced with the aid of Bfxr. Sounds made by Bfxr will include explosions, collisions, and cannon fire. There will also be an alarm that will sound, similar to a warning siren on a ship, when a ship starts to take on water, alerting the user(s) that there is a breach in the ship. The goal is to make the audio aspects fit the theme of the game, specifically to fit the art-style.  
 In addition, the in-game music will be 100% original. This will be produced with the aid of MuseScore. The music will be a nautical-themed, action-adventure piece that will be made to loop after a certain time. The instruments used to make the music will consist of instruments found in an average 21st century orchestra. If possible and time permits, there will be multiple pieces instead of the looping singular piece.
