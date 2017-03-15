@@ -16,4 +16,4 @@ The third and most complex feature is weather effects. Periodically, a hurricane
 The game can be played by 2-4 players and also with 2-4 xbox controllers.
 * Thumbstick - moves player/controls aim of guns/moves ship
 * Bumper - Select/Deselect current room's equipment
-* Left Trigger - Fire gun/Ship throttle
+* Trigger - Fire gun/Ship throttle
