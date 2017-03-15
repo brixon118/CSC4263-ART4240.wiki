@@ -31,6 +31,10 @@
 * Also unlike the ballistic projectile it will not be shot in a straight line, it will be arced. As such it will require gravity physics unlike most other objects.
 
 ## Side Guns
+* The side guns can rotate (50) degrees left and (50) degrees right.
+* While the gun is being controlled, a crosshair is visible. This crosshair is controllable with the thumbstick
+* When the controlling player pushes the trigger
+* 
 
 
 * The script decides which input to use based on the int variable **playerInput**. 
