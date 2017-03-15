@@ -6,7 +6,7 @@
 
 ## Ship Movement
 * Ship movement is handled by a script attached to the root ship object. 
-* The script moves the ship in the direction the nose of the ship is pointed, at a rate of (10 units per second), when the appropriate trigger is held down. 
+* The script moves the ship in the direction the nose of the ship is pointed, at a rate of (30 units per second), when the appropriate trigger is held down. 
 * When the thumbstick is pushed in a direction the ship rotates, at a rate of (10 degrees per second), to match the direction the thumbstick is pointed.
 * The script decides which input to use based on the int variable **playerInput**. 
 * If **playerInput** is equal to 0 then there is no controller input
@@ -16,12 +16,19 @@
 
 ## Projectiles
 ### * General
+* A projectile is an object that is spawned by a script, typically attached to a gun, that has a set velocity applied at spawn.
+* They typically have damage damage value that they subtract from a colliding object's health.
 
+### * Ballistic
+* This projectile is shot by the front gun.
+* This projectile has a collider. 
+* When this projectile collides with an object and if it collided with a room object <the parent class that hallways, navRoom, rightGunRoom, leftGunRoom, and frontGunRoom inherits>, it applies damage to that room. 
 
 ### * Explosive
-* This
-
-### * Balistic
+* This projectile is shot by both of the side guns.
+* Unlike the ballistic projectile this one does not have a collider. 
+* Instead of colliding, when it reaches a y-axis position equal to or less than 0 it will deal damage to all room objects within a (5) unit radius. <This can be achieved with an appropriately sized trigger.
+* Also unlike the ballistic projectile it will not be shot in a straight line, it will be arced. As such it will require gravity physics unlike most other objects.
 
 ## Side Guns
 
