@@ -28,8 +28,9 @@
 ### * Explosive
 * This projectile is shot by both of the side guns.
 * Unlike the ballistic projectile this one does not have a collider. 
-* Instead of colliding, when it reaches a y-axis position equal to or less than 0 it will deal damage to all room objects within a (5) unit radius. <This can be achieved with an appropriately sized trigger.
+* Instead of colliding, when it reaches a z-axis position equal to or less than 0 it will deal damage to all room objects within a (5) unit radius. <This can be achieved with an appropriately sized trigger.
 * Also unlike the ballistic projectile it will not be shot in a straight line, it will be arced. As such it will require gravity physics unlike most other objects.
+* Note: This object require a physics3D component NOT physics2D
 
 ## Side Guns
 * The side guns can rotate (50) degrees left and (50) degrees right.
