@@ -6,14 +6,11 @@
 # Scrap System/Scoring
 ### Repair System
 
-# Music
-Kyle
+# Music - Kyle
 
-# SFX
-Triston
+# SFX - Triston
 
-# Art Assets
-Terrin
+# Art Assets - Terrin
 
 # Death and Respawn
 
