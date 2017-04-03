@@ -1,14 +1,16 @@
 # Fine Tuning Ship
 # Weapon drops
 ## Additional Weapons
-# Scrap System
+# Scrap System/Scoring
 # Repair System
 # Music
 Kyle
 # SFX
 Triston
 # Art Assets
-# Weather System
+Terrin
 # Home Screen
 # Death and Respawn
-# Scoring
+# MiniMap
+
+# Weather System
