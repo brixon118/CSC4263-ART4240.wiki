@@ -2,9 +2,9 @@
 
 # Weapon drops - Kyle
 ### Additional Weapons
-Sniper - side 
-Spreadshot - side 
-MachineGun - side 
+Sniper - side  
+Spreadshot - side  
+MachineGun - side  
 
 Torpedo - front
 
