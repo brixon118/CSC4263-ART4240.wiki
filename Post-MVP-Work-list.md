@@ -4,7 +4,9 @@
 # Scrap System
 # Repair System
 # Music
+Kyle
 # SFX
+Triston
 # Art Assets
 # Weather System
 # Home Screen
