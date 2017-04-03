@@ -2,6 +2,11 @@
 
 # Weapon drops - Kyle
 ### Additional Weapons
+Sniper - side
+Spreadshot - side
+MachineGun - side
+
+Torpedo - front
 
 # Scrap System/Scoring - Robin
 Each team will have to reach a certain amount of scrap to reach the endgame scenario. The endgame scenario requires the team that has reached the required amount of scrap to sink the opposing team's ship to win. When a ship sinks, they lose a set amount of scrap, so it is possible for a team to fall out of the end game state without winning.
