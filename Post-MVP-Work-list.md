@@ -20,6 +20,16 @@ When the game begins and the two ships are spawned, there will be one large amou
 # SFX - Triston
 
 # Art Assets - Terrin
+explosion - animated  
+title - img  
+Water Tread - animated  
+Weapon Box - img  
+Water - animated & tileable  
+Sniper gun - img  
+Spreadshot gun - img  
+Machine gun - img  
+Torpedo - img  
+Sinking water wake - animated  
 
 # Death and Respawn - Miles
 
