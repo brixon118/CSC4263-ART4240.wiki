@@ -1,1 +1,5 @@
-d
+# Scrap
+Scrap can be seen as both a currency and a points system needed to win the game. Scrap is necessary to repair a room than has been damaged. 
+Deposits of scraps can be found around the map, whenever a team's ship is positioned over a scrap deposit that team will take the scrap from the deposit over time until the deposit is depleted. 
+At the beginning of the game there is only one large deposit of scrap in the center of the map resulting in both teams b-lining it to the center to face off. Once the scrap has been completely depleted from the map, a new set of scrap deposits spawn in on the map. As the teams deplete more and more of these deposits, they will naturally run into each other more and thus engage in combat more. 
+Once a team has gathered (1000) scrap they are able to win the round. To win they must destroy the other team's ship while they still have (100)
